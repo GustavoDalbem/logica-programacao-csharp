@@ -12,6 +12,8 @@ Exercícios e anotações dos meus estudos de lógica de programação usando C#
 | 4 | [EntradaDeDadosEmCSharpParte2](EntradaDeDadosEmCSharpParte2) | Entrada de dados: conversão com `int.Parse`, `char.Parse` e `double.Parse`, com exercício de fixação |
 | 5 | [ExercicioResolvido01](ExercicioResolvido01) | Exercício resolvido: cálculo da área e do preço de um terreno a partir da largura, comprimento e preço do metro quadrado |
 | 6 | [FuncoesMatematicasEmCSharp](FuncoesMatematicasEmCSharp) | Funções matemáticas da classe `Math`: `Sqrt` (raiz quadrada), `Pow` (potência) e `Abs` (valor absoluto) |
+| 7 | [ExercicioResolvido02](ExercicioResolvido02) | Exercício resolvido: área, perímetro e diagonal de um retângulo com `Math.Sqrt` e `Math.Pow` |
+| 8 | [ExercicioResolvido03](ExercicioResolvido03) | Exercício resolvido: média de idade de duas pessoas, lendo nome e idade na mesma linha com `Split` |
 
 ## Exercícios do URI Online Judge (beecrowd)
 
@@ -27,7 +29,9 @@ Ficam na pasta [URI](URI), um projeto por problema, com o número do problema no
 | 1006 | [URI1006Media2](URI/URI1006Media2) | Média 2: média ponderada de três notas (pesos 2, 3 e 5) com 1 casa decimal |
 | 1007 | [URI1007Diferenca](URI/URI1007Diferenca) | Diferença: lê quatro inteiros e calcula `A * B - C * D` |
 | 1008 | [URI1008Salario](URI/URI1008Salario) | Salário: calcula o salário a partir das horas trabalhadas e do valor da hora (`int` x `double`) |
+| 1009 | [URI1009SalarioComBonus](URI/URI1009SalarioComBonus) | Salário com Bônus: salário fixo mais 15% de comissão sobre as vendas |
 | 1010 | [URI1010CalculoSimples](URI/URI1010CalculoSimples) | Cálculo Simples: lê duas linhas com `Split` (vetores) e calcula o valor a pagar pelas peças |
+| 1011 | [URI1011Esfera](URI/URI1011Esfera) | Esfera: volume da esfera com `Math.Pow`, usando `4.0/3` para não perder o decimal |
 | 1014 | [URI1014Consumo](URI/URI1014Consumo) | Consumo: calcula o consumo médio (km/l) com 3 casas decimais |
 | 1016 | [URI1016Distancia](URI/URI1016Distancia) | Distância: calcula em quantos minutos um carro alcança o outro |
 | 1017 | [URI1017GastoDeCombustivel](URI/URI1017GastoDeCombustivel) | Gasto de Combustível: litros gastos na viagem, usando casting `(double)` antes da divisão |
