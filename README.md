@@ -14,6 +14,7 @@ Exercícios e anotações dos meus estudos de lógica de programação usando C#
 | 6 | [FuncoesMatematicasEmCSharp](FuncoesMatematicasEmCSharp) | Funções matemáticas da classe `Math`: `Sqrt` (raiz quadrada), `Pow` (potência) e `Abs` (valor absoluto) |
 | 7 | [ExercicioResolvido02](ExercicioResolvido02) | Exercício resolvido: área, perímetro e diagonal de um retângulo com `Math.Sqrt` e `Math.Pow` |
 | 8 | [ExercicioResolvido03](ExercicioResolvido03) | Exercício resolvido: média de idade de duas pessoas, lendo nome e idade na mesma linha com `Split` |
+| 9 | [ExercicioResolvido04](ExercicioResolvido04) | Exercício resolvido: converte segundos em horas, minutos e segundos usando divisão inteira (`/`) e resto (`%`) |
 
 ## Exercícios do URI Online Judge (beecrowd)
 
@@ -35,8 +36,10 @@ Ficam na pasta [URI](URI), um projeto por problema, com o número do problema no
 | 1012 | [URI1012Area](URI/URI1012Area) | Área: áreas do triângulo, círculo, trapézio, quadrado e retângulo a partir de três valores lidos com `Split` |
 | 1013 | [URI1013OMaior](URI/URI1013OMaior) | O Maior: maior entre três inteiros usando a fórmula com `Math.Abs`, em duas etapas |
 | 1014 | [URI1014Consumo](URI/URI1014Consumo) | Consumo: calcula o consumo médio (km/l) com 3 casas decimais |
+| 1015 | [URI1015DistanciaEntreDoisPontos](URI/URI1015DistanciaEntreDoisPontos) | Distância Entre Dois Pontos: distância entre dois pontos com `Math.Pow` e `Math.Sqrt`, calculada em etapas |
 | 1016 | [URI1016Distancia](URI/URI1016Distancia) | Distância: calcula em quantos minutos um carro alcança o outro |
 | 1017 | [URI1017GastoDeCombustivel](URI/URI1017GastoDeCombustivel) | Gasto de Combustível: litros gastos na viagem, usando casting `(double)` antes da divisão |
+| 1019 | [URI1019ConversaoDeTempo](URI/URI1019ConversaoDeTempo) | Conversão de Tempo: converte segundos em `horas:minutos:segundos` com `/` e `%` |
 
 ## Como rodar
 
