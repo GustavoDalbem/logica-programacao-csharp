@@ -32,6 +32,8 @@ Ficam na pasta [URI](URI), um projeto por problema, com o número do problema no
 | 1009 | [URI1009SalarioComBonus](URI/URI1009SalarioComBonus) | Salário com Bônus: salário fixo mais 15% de comissão sobre as vendas |
 | 1010 | [URI1010CalculoSimples](URI/URI1010CalculoSimples) | Cálculo Simples: lê duas linhas com `Split` (vetores) e calcula o valor a pagar pelas peças |
 | 1011 | [URI1011Esfera](URI/URI1011Esfera) | Esfera: volume da esfera com `Math.Pow`, usando `4.0/3` para não perder o decimal |
+| 1012 | [URI1012Area](URI/URI1012Area) | Área: áreas do triângulo, círculo, trapézio, quadrado e retângulo a partir de três valores lidos com `Split` |
+| 1013 | [URI1013OMaior](URI/URI1013OMaior) | O Maior: maior entre três inteiros usando a fórmula com `Math.Abs`, em duas etapas |
 | 1014 | [URI1014Consumo](URI/URI1014Consumo) | Consumo: calcula o consumo médio (km/l) com 3 casas decimais |
 | 1016 | [URI1016Distancia](URI/URI1016Distancia) | Distância: calcula em quantos minutos um carro alcança o outro |
 | 1017 | [URI1017GastoDeCombustivel](URI/URI1017GastoDeCombustivel) | Gasto de Combustível: litros gastos na viagem, usando casting `(double)` antes da divisão |
