@@ -39,7 +39,9 @@ Ficam na pasta [URI](URI), um projeto por problema, com o número do problema no
 | 1015 | [URI1015DistanciaEntreDoisPontos](URI/URI1015DistanciaEntreDoisPontos) | Distância Entre Dois Pontos: distância entre dois pontos com `Math.Pow` e `Math.Sqrt`, calculada em etapas |
 | 1016 | [URI1016Distancia](URI/URI1016Distancia) | Distância: calcula em quantos minutos um carro alcança o outro |
 | 1017 | [URI1017GastoDeCombustivel](URI/URI1017GastoDeCombustivel) | Gasto de Combustível: litros gastos na viagem, usando casting `(double)` antes da divisão |
+| 1018 | [URI1018Cedulas](URI/URI1018Cedulas) | Cédulas: decompõe um valor no menor número de notas, usando `/` (quantas notas) e `%` (quanto sobra) |
 | 1019 | [URI1019ConversaoDeTempo](URI/URI1019ConversaoDeTempo) | Conversão de Tempo: converte segundos em `horas:minutos:segundos` com `/` e `%` |
+| 1020 | [URI1020IdadeEmDias](URI/URI1020IdadeEmDias) | Idade em Dias: converte dias em anos, meses e dias com `/` e `%` |
 
 ## Como rodar
 
