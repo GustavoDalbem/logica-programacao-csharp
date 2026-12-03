@@ -43,6 +43,7 @@ Ficam na pasta [URI](URI), um projeto por problema, com o número do problema no
 | 1019 | [URI1019ConversaoDeTempo](URI/URI1019ConversaoDeTempo) | Conversão de Tempo: converte segundos em `horas:minutos:segundos` com `/` e `%` |
 | 1020 | [URI1020IdadeEmDias](URI/URI1020IdadeEmDias) | Idade em Dias: converte dias em anos, meses e dias com `/` e `%` |
 | 1021 | [URI1021NotasEMoedas](URI/URI1021NotasEMoedas) | Notas e Moedas: decompõe um valor em notas e moedas com `/` e `%`, convertendo `double` para `int` com cast |
+| 1061 | [URI1061TempoDeUmEvento](URI/URI1061TempoDeUmEvento) | Tempo de um Evento: lê dia e horário com `Split`, converte tudo para segundos e calcula a duração em dias, horas, minutos e segundos com `/` e `%` |
 
 ## Como rodar
 
