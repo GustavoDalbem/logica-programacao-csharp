@@ -15,6 +15,8 @@ Exercícios e anotações dos meus estudos de lógica de programação usando C#
 | 7 | [ExercicioResolvido02](ExercicioResolvido02) | Exercício resolvido: área, perímetro e diagonal de um retângulo com `Math.Sqrt` e `Math.Pow` |
 | 8 | [ExercicioResolvido03](ExercicioResolvido03) | Exercício resolvido: média de idade de duas pessoas, lendo nome e idade na mesma linha com `Split` |
 | 9 | [ExercicioResolvido04](ExercicioResolvido04) | Exercício resolvido: converte segundos em horas, minutos e segundos usando divisão inteira (`/`) e resto (`%`) |
+| 10 | [ExercicioResolvido05](ExercicioResolvido05) | Exercício resolvido: soma duas notas e mostra `REPROVADO` se for menor que 60, usando `if` |
+| 11 | [ExercicioResolvido06](ExercicioResolvido06) | Exercício resolvido: raízes da equação do 2º grau (Bhaskara) com `if`/`else`, `\|\|` e `Math.Sqrt` |
 
 ## Exercícios do URI Online Judge (beecrowd)
 
