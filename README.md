@@ -17,6 +17,9 @@ Exercícios e anotações dos meus estudos de lógica de programação usando C#
 | 9 | [ExercicioResolvido04](ExercicioResolvido04) | Exercício resolvido: converte segundos em horas, minutos e segundos usando divisão inteira (`/`) e resto (`%`) |
 | 10 | [ExercicioResolvido05](ExercicioResolvido05) | Exercício resolvido: soma duas notas e mostra `REPROVADO` se for menor que 60, usando `if` |
 | 11 | [ExercicioResolvido06](ExercicioResolvido06) | Exercício resolvido: raízes da equação do 2º grau (Bhaskara) com `if`/`else`, `\|\|` e `Math.Sqrt` |
+| 12 | [ExercicioResolvido07](ExercicioResolvido07) | Exercício resolvido: menor de três números com `if` / `else if` / `else` e `&&` |
+| 13 | [OperadoresDeAtribuicaoCumulativa](OperadoresDeAtribuicaoCumulativa) | Operadores de atribuição cumulativa: conta de telefone usando `+=` (o mesmo que `conta = conta + ...`) |
+| 14 | [EstruturaSwitchCase](EstruturaSwitchCase) | Estrutura `switch`-`case`: mostra o dia da semana a partir de um número, com `break` e `default` |
 
 ## Exercícios do URI Online Judge (beecrowd)
 
