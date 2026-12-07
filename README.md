@@ -49,6 +49,8 @@ Ficam na pasta [URI](URI), um projeto por problema, com o número do problema no
 | 1020 | [URI1020IdadeEmDias](URI/URI1020IdadeEmDias) | Idade em Dias: converte dias em anos, meses e dias com `/` e `%` |
 | 1021 | [URI1021NotasEMoedas](URI/URI1021NotasEMoedas) | Notas e Moedas: decompõe um valor em notas e moedas com `/` e `%`, convertendo `double` para `int` com cast |
 | 1061 | [URI1061TempoDeUmEvento](URI/URI1061TempoDeUmEvento) | Tempo de um Evento: lê dia e horário com `Split`, converte tudo para segundos e calcula a duração em dias, horas, minutos e segundos com `/` e `%` |
+| 1035 | [URI1035TesteDeSelecao1](URI/URI1035TesteDeSelecao1) | Teste de Seleção 1: aceita os valores só se todas as condições forem verdade, juntando-as com `&&` num único `if`/`else` (inclui teste de par com `% 2 == 0`) |
+| 1038 | [URI1038Lanche](URI/URI1038Lanche) | Lanche: descobre o preço pelo código do item com `switch`-`case` e multiplica pela quantidade |
 
 ## Como rodar
 
