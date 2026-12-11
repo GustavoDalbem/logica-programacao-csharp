@@ -51,6 +51,8 @@ Ficam na pasta [URI](URI), um projeto por problema, com o número do problema no
 | 1061 | [URI1061TempoDeUmEvento](URI/URI1061TempoDeUmEvento) | Tempo de um Evento: lê dia e horário com `Split`, converte tudo para segundos e calcula a duração em dias, horas, minutos e segundos com `/` e `%` |
 | 1035 | [URI1035TesteDeSelecao1](URI/URI1035TesteDeSelecao1) | Teste de Seleção 1: aceita os valores só se todas as condições forem verdade, juntando-as com `&&` num único `if`/`else` (inclui teste de par com `% 2 == 0`) |
 | 1038 | [URI1038Lanche](URI/URI1038Lanche) | Lanche: descobre o preço pelo código do item com `switch`-`case` e multiplica pela quantidade |
+| 1044 | [URI1044Multiplos](URI/URI1044Multiplos) | Múltiplos: verifica se dois inteiros são múltiplos entre si testando `A % B == 0 \|\| B % A == 0` |
+| 1046 | [URI1046TempoDeJogo](URI/URI1046TempoDeJogo) | Tempo de Jogo: duração de um jogo que pode passar da meia-noite, com `if`/`else` (`B - A` ou `24 - A + B`) |
 
 ## Como rodar
 
