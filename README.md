@@ -53,6 +53,7 @@ Ficam na pasta [URI](URI), um projeto por problema, com o número do problema no
 | 1038 | [URI1038Lanche](URI/URI1038Lanche) | Lanche: descobre o preço pelo código do item com `switch`-`case` e multiplica pela quantidade |
 | 1044 | [URI1044Multiplos](URI/URI1044Multiplos) | Múltiplos: verifica se dois inteiros são múltiplos entre si testando `A % B == 0 \|\| B % A == 0` |
 | 1046 | [URI1046TempoDeJogo](URI/URI1046TempoDeJogo) | Tempo de Jogo: duração de um jogo que pode passar da meia-noite, com `if`/`else` (`B - A` ou `24 - A + B`) |
+| 1048 | [URI1048AumentoDeSalario](URI/URI1048AumentoDeSalario) | Aumento de Salário: escolhe o percentual por faixa salarial com `if` / `else if` / `else` e calcula o reajuste e o novo salário |
 
 ## Como rodar
 
