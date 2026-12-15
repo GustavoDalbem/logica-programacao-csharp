@@ -50,7 +50,9 @@ Ficam na pasta [URI](URI), um projeto por problema, com o número do problema no
 | 1021 | [URI1021NotasEMoedas](URI/URI1021NotasEMoedas) | Notas e Moedas: decompõe um valor em notas e moedas com `/` e `%`, convertendo `double` para `int` com cast |
 | 1061 | [URI1061TempoDeUmEvento](URI/URI1061TempoDeUmEvento) | Tempo de um Evento: lê dia e horário com `Split`, converte tudo para segundos e calcula a duração em dias, horas, minutos e segundos com `/` e `%` |
 | 1035 | [URI1035TesteDeSelecao1](URI/URI1035TesteDeSelecao1) | Teste de Seleção 1: aceita os valores só se todas as condições forem verdade, juntando-as com `&&` num único `if`/`else` (inclui teste de par com `% 2 == 0`) |
+| 1037 | [URI1037Intervalo](URI/URI1037Intervalo) | Intervalo: diz em qual intervalo ([0,25], (25,50], (50,75], (75,100]) o número está, com `if` / `else if` e `&&` |
 | 1038 | [URI1038Lanche](URI/URI1038Lanche) | Lanche: descobre o preço pelo código do item com `switch`-`case` e multiplica pela quantidade |
+| 1040 | [URI1040Media3](URI/URI1040Media3) | Média 3: média ponderada com aprovado, reprovado ou exame; o exame usa um `if`/`else` aninhado e a saída usa `Math.Round` para arredondar igual ao juiz |
 | 1044 | [URI1044Multiplos](URI/URI1044Multiplos) | Múltiplos: verifica se dois inteiros são múltiplos entre si testando `A % B == 0 \|\| B % A == 0` |
 | 1046 | [URI1046TempoDeJogo](URI/URI1046TempoDeJogo) | Tempo de Jogo: duração de um jogo que pode passar da meia-noite, com `if`/`else` (`B - A` ou `24 - A + B`) |
 | 1048 | [URI1048AumentoDeSalario](URI/URI1048AumentoDeSalario) | Aumento de Salário: escolhe o percentual por faixa salarial com `if` / `else if` / `else` e calcula o reajuste e o novo salário |
